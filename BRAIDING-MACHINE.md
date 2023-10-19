@@ -1,3 +1,6 @@
+# Need statement
+## The braiding machine
+### 1.1 Question & Answers
 |sl no |qustions |answers |objects|functions |costraint|
 |--|--|---|---|----|---|
 |1|combination of colours of threads to be used in mechine|3| | |c| 
@@ -11,4 +14,4 @@
 |9|weight of the machine|about 5 kg | | | c|
 |10|user firendly|yes|O|
 |11|machine should be portable|yes| | |C|
-|12|budget of machine
+|12|budget of machine|5000| | |c|
